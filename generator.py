@@ -2,7 +2,7 @@ import random
 lowerBound = int(input("What is the lower bound for your number? "))
 upperBound = int(input("What is the upper bound for your number? "))
 num = random.randint(lowerBound,upperBound);
-if ((num/2)==0):
+if ((num%2)==0):
   if (num==lowerBound):
     num += 1
     print(num)
