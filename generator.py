@@ -1,8 +1,8 @@
 import random
-lowerBound = input("What is the lower bound for your number? ")
-upperBound = input("What is the upper bound for your number? ")
+lowerBound = int(input("What is the lower bound for your number? "))
+upperBound = int(input("What is the upper bound for your number? "))
 num = random.randint(lowerBound,upperBound);
-if ((num/2)==0):
+if ((num/2)!=0):
   print(num)
 else:
   if (num==lowerBound):
