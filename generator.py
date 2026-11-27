@@ -1,3 +1,4 @@
+import random
 lowerBound = input("What is the lower bound for your number? ")
 upperBound = input("What is the upper bound for your number? ")
 num = random.randint(lowerBound,upperBound);
