@@ -1,3 +1,4 @@
+#def can be optimized but idgaf
 import random
 lowerBound = int(input("What is the lower bound for your number? "))
 upperBound = int(input("What is the upper bound for your number? "))
